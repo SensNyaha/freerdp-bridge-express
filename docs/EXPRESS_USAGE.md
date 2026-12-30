@@ -2,14 +2,14 @@
 
 В 0.5.0 доступен отдельно включаемый буфер изображений. Именованные PNG-профили,
 явные действия браузера, общие лимиты и ограничения описаны в
-[image clipboard](https://github.com/SensNyaha/freerdp-browser-bridge/blob/v0.9.0/docs/CLIPBOARD_BROWSER.md#versioned-050-image-application-acceptance).
+[image clipboard](https://github.com/SensNyaha/freerdp-browser-bridge/blob/v0.9.1/docs/CLIPBOARD_BROWSER.md#versioned-050-image-application-acceptance).
 
 В **0.6.0** управляемые файлы и RDP-диски включаются доверенной настройкой
 `sessions.files`. Файловый Ctrl+C/Ctrl+V остаётся отдельной задачей
-(`clipboardFiles: false`). [Файловый API и настройка](https://github.com/SensNyaha/freerdp-browser-bridge/blob/v0.9.0/docs/FILES.md).
+(`clipboardFiles: false`). [Файловый API и настройка](https://github.com/SensNyaha/freerdp-browser-bridge/blob/v0.9.1/docs/FILES.md).
 
 Адаптер принят в **0.2.4**; текущий набор **0.8.0** опубликован в npm и GitHub.
-[Публичная приёмка 0.8.0](https://github.com/SensNyaha/freerdp-browser-bridge/blob/v0.9.0/docs/RELEASE_0_8_0.md#public-delivery),
+[Публичная приёмка 0.8.0](https://github.com/SensNyaha/freerdp-browser-bridge/blob/v0.9.1/docs/RELEASE_0_8_0.md#public-delivery),
 [release-приёмка](ITERATION_438.md), [контракт](EXPRESS_PLUGIN.md).
 
 ## Установка и структура приложения
@@ -147,7 +147,7 @@ const created = await response.json();
 tokens. Они не являются ни bearer приложения, ни RDP паролем. Для нового
 присоединения получите свежие токены по API, не используйте потраченные.
 Маршруты, record schemas и binary media контракт:
-[PROTOCOL.md](https://github.com/SensNyaha/freerdp-browser-bridge/blob/v0.9.0/PROTOCOL.md). Возвращаемая ошибка должна отображаться без
+[PROTOCOL.md](https://github.com/SensNyaha/freerdp-browser-bridge/blob/v0.9.1/PROTOCOL.md). Возвращаемая ошибка должна отображаться без
 вывода исходных секретных payload в console/error reporting.
 
 Для reference browser harness используйте экспорт установленного пакета:
